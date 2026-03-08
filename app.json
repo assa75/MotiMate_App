@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "CheckSafeApp",
-    "slug": "CheckSafeApp",
+    "name": "MotiMateApp",
+    "slug": "MotiMateApp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
